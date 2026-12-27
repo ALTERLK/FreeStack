@@ -81,13 +81,14 @@ function renderNavLinks(categories: Category[]): string {
   const primary = [
     { href: '/', label: 'Home' },
     { href: '/explore', label: 'Explore Free Directory' },
-    { href: '/collections', label: 'Curated Free Stacks' },
     { href: '/categories', label: 'All Categories' },
+    { href: '/alternatives', label: 'Free Alternatives' },
+    { href: '/compare', label: 'Compare Free Tier' },
+    { href: '/stacks', label: '$0 Starter Stacks' },
+    { href: '/collections', label: 'Curated Free Stacks' },
     { href: '/learning', label: 'Free Learning Hub' },
     { href: '/students', label: 'Student Benefits' },
     { href: '/about', label: 'About & Verification Policy' },
-    { href: '/privacy', label: 'Privacy Policy' },
-    { href: '/terms', label: 'Terms of Service' },
   ];
 
   const primaryHtml = primary
@@ -1161,6 +1162,18 @@ export function buildHomeSsrAsideHtml(ctx: { categories: Category[]; offers: Off
     (col) =>
       `<li><a href="/collections/${encodeURIComponent(col.slug)}">${escapeHtmlText(col.name)}</a> — ${escapeHtmlText(col.description)}</li>`
   ).join('');
+  const alternativeLinks = ALTERNATIVE_HUBS.map(
+    (hub) =>
+      `<li><a href="/alternatives/${encodeURIComponent(hub.slug)}">${escapeHtmlText(hub.targetName)}</a></li>`
+  ).join('');
+  const compareLinks = COMPARISON_HUBS.map(
+    (hub) =>
+      `<li><a href="/compare/${encodeURIComponent(hub.slug)}">${escapeHtmlText(hub.heading)}</a></li>`
+  ).join('');
+  const stackLinks = STACK_BLUEPRINTS.map(
+    (stack) =>
+      `<li><a href="/stacks/${encodeURIComponent(stack.slug)}">${escapeHtmlText(stack.heading)}</a></li>`
+  ).join('');
   const popularTopicLinks = [
     `<a href="/collections/free-llm-apis">Free LLM API for Python</a>`,
     `<a href="/collections/official-mcp-servers">Official MCP servers</a>`,
@@ -1182,6 +1195,12 @@ export function buildHomeSsrAsideHtml(ctx: { categories: Category[]; offers: Off
     `<ul>${popularTopicLinks}</ul>`,
     `<h2>Curated Free Developer Collections</h2>`,
     `<ul>${collectionLinks}</ul>`,
+    `<h2>Free Alternatives Hubs</h2>`,
+    `<ul>${alternativeLinks}</ul>`,
+    `<h2>Head-to-Head Free Tier Comparisons</h2>`,
+    `<ul>${compareLinks}</ul>`,
+    `<h2>$0 Developer Starter Stack Blueprints</h2>`,
+    `<ul>${stackLinks}</ul>`,
     renderFaqSection('Frequently Asked Questions About FreeStack', HOME_FAQ_ITEMS),
     `<h2>Trust Signals &amp; Verification Methodology</h2>`,
     `<ul>`,

@@ -27,8 +27,12 @@ and snapshot H2s for offer/alternatives/compare templates must be parameterized.
 - **Directives: Noindex (15 of 19)** — 13 `needs_review` offers (excluded from
   sitemap/index by policy until human-verified) + `/explore` + `/design-system`
   utility pages. Never blanket-remove.
-- **Response Codes: Blocked by Robots.txt (1, High)** — `/saved` is a local-first
-  utility page, deliberately `Disallow`ed in robots.txt + `noindex`. Correct by design.
+- **Response Codes: `/saved` `noindex` vs `robots.txt` (updated 2026-12-27)** — `/saved`
+  is a local-first utility page with `noindex, follow` (both HTML meta and
+  `X-Robots-Tag`) and is excluded from sitemaps. `Disallow: /saved` was removed
+  from `robots.txt` on 2026-12-27 so Googlebot can recrawl `/saved` (which is
+  linked sitewide from `<header>`) and validate its `noindex` tag cleanly instead
+  of conflicting with `robots.txt`. `/search` and `/api/` remain disallowed.
 - **H2: Multiple (425)** — not an error; multiple H2s in logical hierarchy are valid.
 - **Images: Missing Image Title (18)** — `title` attributes on images are tooltip
   junk and an accessibility anti-pattern; visible text is used instead.

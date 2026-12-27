@@ -673,10 +673,15 @@ export function createApp(options: CreateAppOptions) {
       // training opt-out signal for maximum parser conservatism.
       // Cloudflare managed robots.txt is intentionally NOT used: its prepended
       // blocks can add Disallow groups contradicting these explicit Allows.
-      // Utility surfaces stay out of crawl budgets (added 2026-12-24): search,
-      // saved collections, and the JSON API are tools, not indexable content —
-      // every public content page remains fully allowed for every bot group.
-      const utilityDisallows = ['Disallow: /search', 'Disallow: /saved', 'Disallow: /api/'];
+      // Utility surfaces stay out of crawl budgets (added 2026-12-24): search
+      // and the JSON API are tools, not indexable content — every public
+      // content page remains fully allowed for every bot group.
+      // `/saved` is intentionally NOT disallowed (removed 2026-12-27): it is
+      // linked sitewide from `<header>` and already carries `noindex, follow`
+      // (HTML meta + X-Robots-Tag), so Googlebot must be allowed to crawl it
+      // to validate and keep honoring `noindex` instead of conflicting with
+      // robots.txt.
+      const utilityDisallows = ['Disallow: /search', 'Disallow: /api/'];
       const botBlocks = aiBots.flatMap((bot) => [
         `User-agent: ${bot}`,
         'Allow: /',
