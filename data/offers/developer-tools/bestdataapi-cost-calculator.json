@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "bestdataapi-cost-calculator",
+    "name": "BestDataAPI Cost Calculator",
+    "slug": "bestdataapi-cost-calculator",
+    "provider": "BestDataAPI",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "API Testing",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "api-pricing",
+      "cost-calculator",
+      "web-data",
+      "benchmarks",
+      "browser",
+      "no-login"
+    ]
+  },
+  "description": "Zero-login, pure client-side API bill and migration calculator comparing monthly and annual data-API spend across 12 high-friction commercial verticals, backed by a CC-BY 4.0 Zenodo pricing and WAF benchmark dataset.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Supported verticals",
+        "value": "12 platforms",
+        "period": "unlimited browser runs"
+      },
+      {
+        "name": "Volume presets",
+        "value": "10K to 5M calls",
+        "period": "per month modeled"
+      },
+      {
+        "name": "Shareable presets",
+        "value": "URL query parameters",
+        "period": "unlimited"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "Pure client-side browser tool with zero login and no payment card required."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Models 12 predefined commercial verticals; custom unlisted endpoints are not modeled."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://bestdataapi.com/calculator/",
+    "signup": null,
+    "documentation": "https://doi.org/10.5281/zenodo.25613790",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-bestdataapi-calculator",
+        "url": "https://bestdataapi.com/calculator/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "id": "src-zenodo-25613790",
+        "url": "https://doi.org/10.5281/zenodo.25613790",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-bestdataapi-calculator",
+        "field_path": "description",
+        "quote": "Interactive 12-Platform API Bill & Migration Calculator (Zero Login · Pure Client-Side JS)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-bestdataapi-calculator",
+        "field_path": "classification.pricing_model",
+        "quote": "Interactive 12-Platform API Bill & Migration Calculator (Zero Login · Pure Client-Side JS)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-bestdataapi-calculator",
+        "field_path": "access.requirements.account_required",
+        "quote": "Interactive 12-Platform API Bill & Migration Calculator (Zero Login · Pure Client-Side JS)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-bestdataapi-calculator",
+        "field_path": "access.requirements.card_required",
+        "quote": "Interactive 12-Platform API Bill & Migration Calculator (Zero Login · Pure Client-Side JS)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-bestdataapi-calculator",
+        "field_path": "access.free_limits",
+        "quote": "1. Select Platform (12 High-Friction Commercial Verticals)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zenodo-25613790",
+        "field_path": "links.documentation",
+        "quote": "2026 Global E-Commerce & Social API Access Benchmark: WAF Friction, Latency & USD-per-1K Cost Matrix Across 171 Platforms",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": "2026-12-26",
+    "notes": "Affiliated submission by BestDataAPI maintainer. Verified all quotes on bestdataapi.com/calculator/ and Zenodo DOI 10.5281/zenodo.25613790 on 2026-12-26 without signing in."
+  },
+  "metadata": {
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "featured": false,
+    "contributor": "odb-curator",
+    "evidence_type": "docs"
+  }
+}
