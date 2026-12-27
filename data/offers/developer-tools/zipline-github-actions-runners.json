@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "zipline-github-actions-runners",
+    "name": "Zipline",
+    "slug": "zipline-github-actions-runners",
+    "provider": "Zipline",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "CI/CD",
+    "resource_type": "developer_tool",
+    "pricing_model": "free_tier",
+    "tags": [
+      "ci-cd",
+      "github-actions",
+      "runners",
+      "docker",
+      "os:linux"
+    ]
+  },
+  "description": "Hosted Linux x86-64 runners for GitHub Actions. A job moves by changing its runs-on label, and each job gets a new virtual machine that is deleted when the job ends.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Runner time",
+        "value": "12,000 vCPU-minutes",
+        "period": "per month"
+      },
+      {
+        "name": "Actions cache",
+        "value": "500 GiB",
+        "period": "per organization"
+      },
+      {
+        "name": "Job length",
+        "value": "6 hours",
+        "period": "per job"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "unknown",
+      "payment_method_notes": "The pricing page and the docs do not state whether a payment card is needed for the free minutes."
+    },
+    "commercial_use": "unknown",
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Linux x86-64 only: no macOS, Windows, Arm or GPU runners.",
+      "The free vCPU-minutes do not cover storage such as Docker layer cache.",
+      "Runner time after the monthly allowance is paid."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://zipline.fast",
+    "signup": "https://zipline.fast/app",
+    "documentation": "https://zipline.fast/docs",
+    "pricing": "https://zipline.fast/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-zipline-pricing",
+        "url": "https://zipline.fast/pricing",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-27"
+      },
+      {
+        "id": "src-zipline-docs",
+        "url": "https://zipline.fast/docs",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-27"
+      },
+      {
+        "id": "src-zipline-quickstart",
+        "url": "https://zipline.fast/docs/quickstart",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-27"
+      },
+      {
+        "id": "src-zipline-machine",
+        "url": "https://zipline.fast/docs/machine",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-27"
+      },
+      {
+        "id": "src-zipline-limits",
+        "url": "https://zipline.fast/docs/for-agents",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-zipline-docs",
+        "field_path": "description",
+        "quote": "Zipline runs your GitHub Actions jobs on Linux x86-64 runners.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zipline-docs",
+        "field_path": "description",
+        "quote": "Point runs-on at Zipline. Steps, actions, secrets and the Actions cache stay as they are.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zipline-machine",
+        "field_path": "description",
+        "quote": "Each job gets a new virtual machine with its own kernel, deleted when the job ends.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zipline-pricing",
+        "field_path": "classification.pricing_model",
+        "quote": "The next month starts with 12,000 free again, on any size.",
+        "confidence": "high",
+        "notes": "The allowance comes back every month, it is not a trial."
+      },
+      {
+        "source_id": "src-zipline-pricing",
+        "field_path": "access.free_limits",
+        "quote": "12,000 vCPU-minutes every month, on any size.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zipline-pricing",
+        "field_path": "access.free_limits",
+        "quote": "The first 500 GiB of each organization are free. You pay only for what is stored above them.",
+        "confidence": "high",
+        "notes": "From the Actions cache row."
+      },
+      {
+        "source_id": "src-zipline-machine",
+        "field_path": "access.free_limits",
+        "quote": "A job runs for up to 6 hours, as on GitHub-hosted runners, and timeout-minutes works as usual.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zipline-quickstart",
+        "field_path": "access.requirements.account_required",
+        "quote": "Sign in to the app with GitHub and choose the repositories Zipline may serve.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zipline-limits",
+        "field_path": "access.restrictions",
+        "quote": "Linux x86-64 only. There are no macOS, Windows, Arm or GPU runners.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-zipline-pricing",
+        "field_path": "access.restrictions",
+        "quote": "Storage is billed for the time it is kept. The free vCPU-minutes do not pay for it.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted by the vendor. The card rule is unknown because the public pages do not state it."
+  },
+  "metadata": {
+    "created_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "featured": false,
+    "contributor": "shmuelhizmi",
+    "evidence_type": "pricing_doc"
+  }
+}

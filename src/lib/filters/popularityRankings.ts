@@ -788,6 +788,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'nexus-shell-mac-ssh',
     'prism-a11y-l10n-scanner',
     'bestdataapi-cost-calculator',
+    'zipline-github-actions-runners',
   ],
 
   'security-networking': [
