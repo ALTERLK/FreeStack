@@ -787,6 +787,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'feweroc-opencode-token-plugin',
     'nexus-shell-mac-ssh',
     'prism-a11y-l10n-scanner',
+    'bestdataapi-cost-calculator',
   ],
 
   'security-networking': [

@@ -118,17 +118,21 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 150 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools has 150 verified offers and one pending review across 11 subcategories', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 150, `Expected 150 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 151);
+  assert.equal(devTools.filter((o) => o.verification.status === 'verified').length, 150);
+  assert.deepEqual(
+    devTools.filter((o) => o.verification.status === 'needs_review').map((o) => o.identity.slug),
+    ['bestdataapi-cost-calculator']
+  );
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
-    assert.equal(
-      offer.verification.status,
-      'verified',
+    assert.ok(
+      offer.verification.status === 'verified' || offer.identity.slug === 'bestdataapi-cost-calculator',
       `Developer tool ${offer.identity.slug} must be verified`
     );
     assert.equal(
