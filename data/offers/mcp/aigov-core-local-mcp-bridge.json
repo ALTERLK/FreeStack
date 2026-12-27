@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "offer-aigov-core-local-mcp-bridge",
+    "name": "AIGov Core Local MCP Bridge",
+    "slug": "aigov-core-local-mcp-bridge",
+    "provider": "AIGov",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "mcp",
+    "subcategory": "Security",
+    "resource_type": "mcp_server",
+    "pricing_model": "open_source",
+    "tags": [
+      "mcp",
+      "ai-governance",
+      "audit",
+      "security",
+      "open-source",
+      "lang:python",
+      "scope:local"
+    ]
+  },
+  "description": "Local stdio MCP bridge bundled with AIGov Core for repository checks and evidence validation. The bridge runs in the full repository checkout; real write operations require the configured trusted authorization flow.",
+  "access": {
+    "free_limits": [],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "The local repository documentation does not explicitly state a payment card requirement. Hosted services are outside the scope of this listing."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Requires a full repository checkout and Python. Some checks require project dependencies.",
+      "Real writes require configured trusted execution and approval; dry runs are local."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Open-source repository under AGPL-3.0; deployment requirements depend on the selected checks."
+  },
+  "links": {
+    "official": "https://github.com/AIGovDev/aigov-core",
+    "signup": null,
+    "documentation": "https://github.com/AIGovDev/aigov-core/blob/a088a33dbfdc5c4125a034b6b35bd9bee056486d/.cursor-plugin/README.md",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "aigov-core-readme",
+        "url": "https://github.com/AIGovDev/aigov-core/blob/a088a33dbfdc5c4125a034b6b35bd9bee056486d/README.md",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-27"
+      },
+      {
+        "id": "aigov-core-mcp-docs",
+        "url": "https://github.com/AIGovDev/aigov-core/blob/a088a33dbfdc5c4125a034b6b35bd9bee056486d/.cursor-plugin/README.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-27"
+      },
+      {
+        "id": "aigov-core-license",
+        "url": "https://github.com/AIGovDev/aigov-core/blob/a088a33dbfdc5c4125a034b6b35bd9bee056486d/LICENSE",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "aigov-core-readme",
+        "field_path": "description",
+        "quote": "a local stdio MCP bridge",
+        "confidence": "high"
+      },
+      {
+        "source_id": "aigov-core-mcp-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "the same argv shape everywhere",
+        "confidence": "medium",
+        "notes": "The local CLI configuration is documented; a hosted account requirement is not explicitly stated for the bridge."
+      },
+      {
+        "source_id": "aigov-core-license",
+        "field_path": "classification.pricing_model",
+        "quote": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "confidence": "high"
+      },
+      {
+        "source_id": "aigov-core-readme",
+        "field_path": "access.restrictions",
+        "quote": "you do not need a hosted account or an external model API",
+        "confidence": "medium",
+        "notes": "Repository local reproduction; consult the MCP documentation for runtime and write prerequisites."
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Self-submission by AIGov maintainer. Official repository and local MCP documentation checked 2026-12-27. Payment card and account requirements are not explicitly stated for the bridge."
+  },
+  "metadata": {
+    "created_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "featured": false,
+    "contributor": "MonikaDvorackova"
+  }
+}

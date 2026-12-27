@@ -138,6 +138,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'mcp-microsoft-playwright-mcp',
     'mcp-upstash-context7',
     'filesystem-mcp',
+    'aigov-core-local-mcp-bridge',
     'mcp-modelcontextprotocol-server-fetch',
     'mcp-modelcontextprotocol-server-memory',
     'mcp-modelcontextprotocol-server-everything',
