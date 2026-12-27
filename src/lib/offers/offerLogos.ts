@@ -1113,6 +1113,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'ax-engine-sglang-replay': '/logos/ax-engine-sglang.png',
   'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
   'screenmint-screenshot-video-api': '/logos/screenmint.svg',
+  'mikrotik-mcp': '/logos/mikrotik-mcp.svg',
   'supaseo-mcp': '/logos/supaseo-mcp.svg',
   'csv-import-guard': '/logos/csv-import-guard.svg',
 };
