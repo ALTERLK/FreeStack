@@ -119,9 +119,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Affiliated submission by BestDataAPI maintainer. Verified all quotes on bestdataapi.com/calculator/ and Zenodo DOI 10.5281/zenodo.25613790 on 2026-12-27 without signing in. Set card_required to unknown because the calculator page does not explicitly state a payment card requirement."
+    "status": "verified",
+    "last_verified_at": "2026-12-27",
+    "notes": "Live-verified quotes against https://bestdataapi.com/calculator/ (meta description free/zero-login, JSON-LD price 0 USD, calculator UI text) and Zenodo DOI 10.5281/zenodo.25613790 on 2026-12-27. Kept card_required as unknown because the page does not explicitly state a payment card requirement."
   },
   "metadata": {
     "created_at": "2026-12-26",

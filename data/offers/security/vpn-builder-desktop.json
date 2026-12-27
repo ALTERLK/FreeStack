@@ -116,9 +116,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Maintainer submission. GitHub download and account requirements for provider services are separate. The provider card rules have not been verified."
+    "status": "verified",
+    "last_verified_at": "2026-12-27",
+    "notes": "Live-verified 7/7 quotes against https://github.com/NikiTea/vpn-builder/blob/main/README.en.md and logo vpn-builder-desktop.svg (235 B) on 2026-12-27. Third-party Cloudflare and Gcore card rules remain unstated and are kept as unknown."
   },
   "metadata": {
     "created_at": "2026-12-26",

@@ -118,6 +118,10 @@ const WATCHLIST_PATHS = [
   '/offer/nexus-shell-mac-ssh',
   '/offer/prism-a11y-l10n-scanner',
   '/offer/percentfolio-pdf-evidence-api',
+  '/offer/vpn-builder-desktop',
+  '/offer/screenmint-screenshot-video-api',
+  '/offer/mikrotik-mcp',
+  '/offer/bestdataapi-cost-calculator',
 ] as const;
 
 interface LogEntry {

@@ -102,9 +102,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Submitted by the maintainer. The example covers local simulation with a supplied configuration and synthetic traffic."
+    "status": "verified",
+    "last_verified_at": "2026-12-27",
+    "notes": "Live-verified 4/4 quotes against simulator.md, README.md, and LICENSE in https://github.com/mikrotik-mcp/mikrotik-mcp plus mikrotik-mcp.svg (527 B) on 2026-12-27. No numeric quota or card rule is documented locally."
   },
   "metadata": {
     "created_at": "2026-12-26",

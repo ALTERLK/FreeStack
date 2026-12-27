@@ -105,6 +105,7 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   assert.equal(resolveOfferBrandLogoSrc(pdfEvidence), '/logos/getdaykit.svg');
   const screenmint = bySlug.get('screenmint-screenshot-video-api')!;
   assert.equal(screenmint.classification.subcategory, 'Development');
+  assert.equal(screenmint.verification.status, 'verified');
   assert.equal(resolveOfferBrandLogoSrc(screenmint), '/logos/screenmint.svg');
 
   const publicDir = path.resolve(process.cwd(), 'public');
@@ -118,21 +119,17 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools has 150 verified offers and one pending review across 11 subcategories', () => {
+test('Developer Tools category contains 151 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 151);
-  assert.equal(devTools.filter((o) => o.verification.status === 'verified').length, 150);
-  assert.deepEqual(
-    devTools.filter((o) => o.verification.status === 'needs_review').map((o) => o.identity.slug),
-    ['bestdataapi-cost-calculator']
-  );
+  assert.equal(devTools.length, 151, `Expected 151 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
-    assert.ok(
-      offer.verification.status === 'verified' || offer.identity.slug === 'bestdataapi-cost-calculator',
+    assert.equal(
+      offer.verification.status,
+      'verified',
       `Developer tool ${offer.identity.slug} must be verified`
     );
     assert.equal(
@@ -257,21 +254,16 @@ test('Databases & Backend category contains 127 verified offers across 10 subcat
   );
 });
 
-test('Security & Networking category contains 125 verified offers and 1 awaiting review across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Security & Networking category contains 126 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const secNet = offers.filter((o) => o.classification.category === 'security-networking');
 
-  assert.equal(secNet.length, 126);
-  assert.equal(secNet.filter((o) => o.verification.status === 'verified').length, 125);
-  assert.deepEqual(
-    secNet.filter((o) => o.verification.status === 'needs_review').map((o) => o.identity.slug),
-    ['vpn-builder-desktop']
-  );
+  assert.equal(secNet.length, 126, `Expected 126 verified Security & Networking offers, found ${secNet.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of secNet) {
-    assert.equal(offer.verification.status, offer.identity.slug === 'vpn-builder-desktop' ? 'needs_review' : 'verified');
+    assert.equal(offer.verification.status, 'verified', `Security & Networking offer ${offer.identity.slug} must be verified`);
     subcategories.add(offer.classification.subcategory);
     assert.ok(
       resolveOfferBrandLogoSrc(offer),
