@@ -20,7 +20,7 @@
 [![Live Directory](https://img.shields.io/badge/Live_App-thefreestack.com-FFE359?style=for-the-badge&labelColor=101014)](https://thefreestack.com)
 [![Verified](https://img.shields.io/badge/Verified-8%2C335_%2F_8%2C533_(97.7%25)-62D962?style=for-the-badge&labelColor=101014)](https://thefreestack.com/explore)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-5%2C008-59ACFF?style=for-the-badge&labelColor=101014)](https://thefreestack.com/category/mcp)
-[![No Card Required](https://img.shields.io/badge/No_Credit_Card-8%2C482_Tools-FF8CBC?style=for-the-badge&labelColor=101014)](https://thefreestack.com/collections/no-credit-card)
+[![No Card Required](https://img.shields.io/badge/No_Credit_Card-8%2C483_Tools-FF8CBC?style=for-the-badge&labelColor=101014)](https://thefreestack.com/collections/no-credit-card)
 
 [![CI](https://github.com/aniketkolse/FreeStack/actions/workflows/ci.yml/badge.svg)](https://github.com/aniketkolse/FreeStack/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/aniketkolse/FreeStack/actions/workflows/codeql.yml/badge.svg)](https://github.com/aniketkolse/FreeStack/actions/workflows/codeql.yml)
@@ -33,7 +33,7 @@
 
 </div>
 
-[**Live Directory**](https://thefreestack.com) · [**What's New**](#-whats-new-december-2026) · [**Best Free Picks by Use Case**](#-best-free-developer-tools-by-use-case-2026-quick-picks) · [**16 Curated Hubs**](#-16-curated-free-developer-collections) · [**Free AI APIs**](#-free-ai-tools--free-llm-apis-no-credit-card) · [**5,008 MCP Servers**](#-5008-free-mcp-servers--official-sdks) · [**2,433 Public APIs**](#-2432-free-public-apis-no-api-key--cors-enabled) · [**All 11 Stacks**](#-explore-all-11-free-developer-stacks) · [**JSON & AI Feeds**](#-consume-freestack-programmatically-json-feeds--ai-discovery) · [**FAQ**](#-frequently-asked-questions) · [**🔎 Find FreeStack**](#-find-freestack-anywhere-you-search)
+[**Live Directory**](https://thefreestack.com) · [**What's New**](#-whats-new-december-2026) · [**Best Free Picks by Use Case**](#-best-free-developer-tools-by-use-case-2026-quick-picks) · [**16 Curated Hubs**](#-16-curated-free-developer-collections) · [**Free AI APIs**](#-free-ai-tools--free-llm-apis-no-credit-card) · [**5,008 MCP Servers**](#-5008-free-mcp-servers--official-sdks) · [**2,433 Public APIs**](#-2433-free-public-apis-no-api-key--cors-enabled) · [**All 11 Stacks**](#-explore-all-11-free-developer-stacks) · [**JSON & AI Feeds**](#-consume-freestack-programmatically-json-feeds--ai-discovery) · [**FAQ**](#-frequently-asked-questions) · [**🔎 Find FreeStack**](#-find-freestack-anywhere-you-search)
 
 </div>
 
