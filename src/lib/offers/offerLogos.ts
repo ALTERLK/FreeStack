@@ -762,6 +762,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'pwn-college-asu-binary-exploitation-dojo': '/logos/brand-pwncollege.webp',
 
   // Student Benefits
+  'simafri-vps-for-students': '/logos/brand-simafri.svg',
   'azure-for-students': '/logos/azure.svg',
   'figma-education': '/logos/figma.svg',
   'github-foundations-student-certification': '/logos/github.svg',

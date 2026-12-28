@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "offer-simafri-vps-for-students",
+    "name": "Simafri VPS for Students",
+    "slug": "simafri-vps-for-students",
+    "provider": "Fondation Simafri",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "student-benefits",
+    "subcategory": "Free Student Domains & Web Hosting",
+    "resource_type": "student_benefit",
+    "pricing_model": "student_exclusive",
+    "tags": [
+      "Student ID / .edu Required",
+      "vps",
+      "linux",
+      "root-access",
+      "web-hosting"
+    ]
+  },
+  "description": "A Linux VPS with root access over SSH, free for 10 months, for students whose school partners with Fondation Simafri. Encrypted nightly backups, anti-DDoS filtering, an HTTPS certificate and Full-Stack Assistance are included.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Compute",
+        "value": "1 vCPU",
+        "period": "per VPS"
+      },
+      {
+        "name": "Memory",
+        "value": "2 GB",
+        "period": "per VPS"
+      },
+      {
+        "name": "Storage",
+        "value": "20 GB NVMe",
+        "period": "per VPS"
+      },
+      {
+        "name": "Encrypted backup",
+        "value": "1",
+        "period": "per night"
+      },
+      {
+        "name": "Backup history",
+        "value": "7 nights",
+        "period": "rolling"
+      },
+      {
+        "name": "Duration",
+        "value": "10 months",
+        "period": "per student"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "unknown",
+      "payment_method_notes": "The student page does not state whether a payment card is required."
+    },
+    "validity": {
+      "type": "fixed_period",
+      "duration": "10 months",
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Places are limited and subject to available stock.",
+      "After the 10 months, the server continues at the regular rate or the data is returned to the student."
+    ]
+  },
+  "eligibility": {
+    "student_access": "exclusive",
+    "regions": [],
+    "conditions": "Students whose school partners with Fondation Simafri; the school confirms their enrollment. Any school can become a partner."
+  },
+  "links": {
+    "official": "https://www.simafri.com/en/free-vps-for-students/",
+    "signup": "https://www.simafri.com/en/free-vps-for-students/",
+    "documentation": "https://docs.simafri.com/en/vps-pro/",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "simafri-vps-for-students",
+        "url": "https://www.simafri.com/en/free-vps-for-students/",
+        "source_type": "student_page",
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.free_limits[0].value",
+        "quote": "VPS Pro 1: 1 vCPU, 2 GB of memory, 20 GB of storage",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.free_limits[1].value",
+        "quote": "VPS Pro 1: 1 vCPU, 2 GB of memory, 20 GB of storage",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.free_limits[2].value",
+        "quote": "It is a VPS Pro 1: 1 vCPU, 2 GB of memory and 20 GB of NVMe storage.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.free_limits[3].value",
+        "quote": "One encrypted copy per night, outside the machine, seven nights of history",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.free_limits[4].value",
+        "quote": "One encrypted copy per night, outside the machine, seven nights of history",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.free_limits[5].value",
+        "quote": "For 10 months: Fondation Simafri covers the VPS Pro 1 for that whole period.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.validity.duration",
+        "quote": "For 10 months: Fondation Simafri covers the VPS Pro 1 for that whole period.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.requirements.account_required",
+        "quote": "You add your public SSH key in your my.simafri.com account.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.restrictions[0]",
+        "quote": "The number of places is limited. This offer is subject to available stock.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "access.restrictions[1]",
+        "quote": "You can continue at the regular rate; otherwise, your data is returned to you.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "simafri-vps-for-students",
+        "field_path": "eligibility.conditions",
+        "quote": "Students whose school partners with Fondation Simafri: the school is the one that confirms their enrollment.",
+        "confidence": "high",
+        "notes": "The page says nothing about a payment card, so card_required stays unknown."
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted by Simafri. The student page states no card rule."
+  },
+  "metadata": {
+    "created_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "evidence_type": "other",
+    "contributor": "simon-vasconcelos-lee"
+  }
+}

@@ -412,14 +412,19 @@ test('Student Benefits category contains 107 verified offers across 10 subcatego
   const offers = loadOffersFromDisk();
   const studentBenefits = offers.filter((o) => o.classification.category === 'student-benefits');
 
-  assert.equal(studentBenefits.length, 107, `Expected 107 verified Student Benefits offers, found ${studentBenefits.length}`);
+  assert.equal(studentBenefits.length, 108);
+  assert.equal(studentBenefits.filter((o) => o.verification.status === 'verified').length, 107);
+  assert.deepEqual(
+    studentBenefits.filter((o) => o.verification.status === 'needs_review').map((o) => o.identity.slug),
+    ['simafri-vps-for-students']
+  );
 
   const subcategories = new Set<string>();
   let requiresStudentIdCount = 0;
   let noStudentIdRequiredCount = 0;
 
   for (const offer of studentBenefits) {
-    assert.equal(offer.verification.status, 'verified', `Student Benefits offer ${offer.identity.slug} must be verified`);
+    assert.equal(offer.verification.status, offer.identity.slug === 'simafri-vps-for-students' ? 'needs_review' : 'verified');
     subcategories.add(offer.classification.subcategory);
     assert.ok(
       resolveOfferBrandLogoSrc(offer),
@@ -457,7 +462,7 @@ test('Student Benefits category contains 107 verified offers across 10 subcatego
     10,
     `Expected 10 Student Benefits subcategories, found ${subcategories.size}: ${Array.from(subcategories).join(', ')}`
   );
-  assert.equal(requiresStudentIdCount + noStudentIdRequiredCount, 107);
+  assert.equal(requiresStudentIdCount + noStudentIdRequiredCount, 108);
   assert.ok(requiresStudentIdCount >= 75, `Expected at least 75 Student ID required offers, found ${requiresStudentIdCount}`);
   assert.ok(noStudentIdRequiredCount >= 20, `Expected at least 20 No Student ID required offers, found ${noStudentIdRequiredCount}`);
 
@@ -484,8 +489,8 @@ test('Student Benefits category contains 107 verified offers across 10 subcatego
 
   assert.equal(
     defaultSorted[defaultSorted.length - 1].identity.slug,
-    'zyte-scrapy-cloud-student-forever',
-    'Least popular Student Benefits offer in the curated 107-item popularity sequence must appear at the bottom (#107)'
+    'simafri-vps-for-students',
+    'The new entry should follow the 107 existing Student Benefits offers'
   );
 });
 

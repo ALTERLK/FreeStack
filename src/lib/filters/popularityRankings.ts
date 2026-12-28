@@ -1286,6 +1286,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'gorails-github-student-access',
     'symfonycasts-student-subscription',
     'zyte-scrapy-cloud-student-forever',
+    'simafri-vps-for-students',
   ],
 };
 
