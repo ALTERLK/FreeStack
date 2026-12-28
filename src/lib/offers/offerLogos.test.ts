@@ -109,7 +109,7 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   assert.equal(resolveOfferBrandLogoSrc(screenmint), '/logos/screenmint.svg');
   const equibles = bySlug.get('equibles-financial-data-api')!;
   assert.equal(equibles.classification.subcategory, 'Finance');
-  assert.equal(equibles.verification.status, 'needs_review');
+  assert.equal(equibles.verification.status, 'verified');
   assert.equal(resolveOfferBrandLogoSrc(equibles), '/logos/equibles.png');
 
   const publicDir = path.resolve(process.cwd(), 'public');
@@ -123,18 +123,18 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 151 verified and 1 pending developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 152 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 152, `Expected 152 Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 152, `Expected 152 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
     assert.equal(
       offer.verification.status,
-      offer.identity.slug === 'zipline-github-actions-runners' ? 'needs_review' : 'verified',
-      `Unexpected status for ${offer.identity.slug}`
+      'verified',
+      `Developer tool ${offer.identity.slug} must be verified`
     );
     assert.equal(
       offer.classification.resource_type,
@@ -411,24 +411,19 @@ test('Cloud & Hosting category contains 108 verified offers across 10 subcategor
   );
 });
 
-test('Student Benefits category contains 107 verified offers across 10 subcategories with explicit Student ID vs No Student ID classification and most popular perks at top by default', async () => {
+test('Student Benefits category contains 108 verified offers across 10 subcategories with explicit Student ID vs No Student ID classification and most popular perks at top by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const studentBenefits = offers.filter((o) => o.classification.category === 'student-benefits');
 
-  assert.equal(studentBenefits.length, 108);
-  assert.equal(studentBenefits.filter((o) => o.verification.status === 'verified').length, 107);
-  assert.deepEqual(
-    studentBenefits.filter((o) => o.verification.status === 'needs_review').map((o) => o.identity.slug),
-    ['simafri-vps-for-students']
-  );
+  assert.equal(studentBenefits.length, 108, `Expected 108 verified Student Benefits offers, found ${studentBenefits.length}`);
 
   const subcategories = new Set<string>();
   let requiresStudentIdCount = 0;
   let noStudentIdRequiredCount = 0;
 
   for (const offer of studentBenefits) {
-    assert.equal(offer.verification.status, offer.identity.slug === 'simafri-vps-for-students' ? 'needs_review' : 'verified');
+    assert.equal(offer.verification.status, 'verified', `Student Benefits offer ${offer.identity.slug} must be verified`);
     subcategories.add(offer.classification.subcategory);
     assert.ok(
       resolveOfferBrandLogoSrc(offer),

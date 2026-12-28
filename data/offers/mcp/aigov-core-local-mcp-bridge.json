@@ -104,9 +104,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Self-submission by AIGov maintainer. Official repository and local MCP documentation checked 2026-12-27. Payment card and account requirements are not explicitly stated for the bridge."
+    "status": "verified",
+    "last_verified_at": "2026-12-28",
+    "notes": "Self-submission by AIGov maintainer (PR #172). All 4/4 quotes live-verified by maintainer on 2026-12-28 against the pinned GitHub commit a088a33dbfdc5c4125a034b6b35bd9bee056486d. Payment card and hosted account requirements are not explicitly stated for the local bridge and remain unknown."
   },
   "metadata": {
     "created_at": "2026-12-27",

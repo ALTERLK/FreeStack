@@ -8,8 +8,8 @@
  * instead of silently shipping a stale claim.
  */
 export const CATALOG_TOTAL_OFFERS = 8_541;
-export const CATALOG_VERIFIED_OFFERS = 8_339;
-export const CATALOG_NEEDS_REVIEW_OFFERS = 202;
+export const CATALOG_VERIFIED_OFFERS = 8_344;
+export const CATALOG_NEEDS_REVIEW_OFFERS = 197;
 export const CATALOG_NO_CARD_OFFERS = 8_484;
 
 export const formatCatalogCount = (value: number): string => value.toLocaleString('en-US');

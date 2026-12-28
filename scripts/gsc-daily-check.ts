@@ -122,6 +122,11 @@ const WATCHLIST_PATHS = [
   '/offer/screenmint-screenshot-video-api',
   '/offer/mikrotik-mcp',
   '/offer/bestdataapi-cost-calculator',
+  '/offer/simafri-vps-for-students',
+  '/offer/aigov-core-local-mcp-bridge',
+  '/offer/zipline-github-actions-runners',
+  '/offer/equibles-financial-data-api',
+  '/offer/agent-parts-directory-api',
 ] as const;
 
 interface LogEntry {

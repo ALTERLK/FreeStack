@@ -170,9 +170,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Submitted by Simafri. The student page states no card rule."
+    "status": "verified",
+    "last_verified_at": "2026-12-28",
+    "notes": "Submitted by Simafri (PR #171, closes #167). All 11/11 quotes live-verified by maintainer on 2026-12-28 against simafri.com/en/free-vps-for-students/ (HTTP 200) and docs.simafri.com/en/vps-pro/ (HTTP 200). The student page states no card rule, so card_required remains unknown."
   },
   "metadata": {
     "created_at": "2026-12-27",

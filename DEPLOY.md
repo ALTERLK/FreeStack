@@ -8,11 +8,11 @@ FreeStack deploys directly to **Cloudflare Pages** as a pre-rendered static edge
 
 Running `npm run build:pages` executes [`scripts/build-pages.ts`](./scripts/build-pages.ts) and generates `dist-pages/`:
 
-- **8,863 Pre-Rendered SEO HTML Pages**: Real static HTML with `<title>`, `<meta description>`, `<link rel="canonical" href="https://thefreestack.com/...">`, OpenGraph/Twitter tags, `WebPage` + `BreadcrumbList` + `FAQPage` (verified offers only) JSON-LD, crawlable SSR content, and zero-CLS inlined `<script id="freestack-route-data">` for:
+- **8,867 Pre-Rendered SEO HTML Pages**: Real static HTML with `<title>`, `<meta description>`, `<link rel="canonical" href="https://thefreestack.com/...">`, OpenGraph/Twitter tags, `WebPage` + `BreadcrumbList` + `FAQPage` (verified offers only) JSON-LD, crawlable SSR content, and zero-CLS inlined `<script id="freestack-route-data">` for:
   - `/` (Homepage), `/explore`, `/categories`, `/collections`, `/learning`, `/students`, `/about`, `/privacy`, `/privacy-requests`, `/terms`, `/design-system`, `/search`, `/saved`, and native `/404.html`
   - All **16 Curated Collections** (`/collections/<slug>`)
   - All **11 Categories** (`/category/<slug>`) plus all crawlable paginated pages (`/category/<slug>/page/<n>`)
-  - All **8,541 Offers** (`/offer/<slug>`; 8,339 verified = indexable, 202 `needs_review` pre-rendered but `noindex, follow` and excluded from the sitemap)
+  - All **8,541 Offers** (`/offer/<slug>`; 8,344 verified = indexable, 197 `needs_review` pre-rendered but `noindex, follow` and excluded from the sitemap)
 - **Zero-API-Latency Client Search & Sharded Details (`/_data/`)**:
   - `/_data/catalog-index.json` (lazy-loaded once when filtering/searching in SPA mode, running the exact `OfferCatalogIndex` engine client-side)
   - `/_data/details/000.json`..`199.json` (200 deterministic FNV-1a shards so SPA offer-detail clicks fetch ~35 KB gzip from Cloudflare's edge)

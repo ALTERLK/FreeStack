@@ -174,9 +174,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Submitted by the vendor. The card rule is unknown because the public pages do not state it."
+    "status": "verified",
+    "last_verified_at": "2026-12-28",
+    "notes": "Submitted by the vendor (PR #173). All 10/10 quotes live-verified by maintainer on 2026-12-28 across zipline.fast pricing and docs pages (all HTTP 200). The card rule stays unknown because the public pages do not state it."
   },
   "metadata": {
     "created_at": "2026-12-27",
