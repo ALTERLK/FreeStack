@@ -17,7 +17,7 @@ export const HOME_CURATED_STACK_COUNTS = {
   noCreditCard: CATALOG_NO_CARD_OFFERS,
   freeLlmApis: 67,
   officialMcpServers: 456,
-  noApiKeyApis: 1_153,
-  corsEnabledApis: 1_100,
+  noApiKeyApis: 1_154,
+  corsEnabledApis: 1_101,
   freeDatabasesNoCard: 124,
 } as const;

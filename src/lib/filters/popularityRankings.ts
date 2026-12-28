@@ -284,6 +284,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'pangolinfo-amazon-scraper-api',
     'screenmint-screenshot-video-api',
     'equibles-financial-data-api',
+    'agent-parts-directory-api',
   ],
 
   'design-creative': [

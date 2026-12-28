@@ -1117,6 +1117,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
   'screenmint-screenshot-video-api': '/logos/screenmint.svg',
   'equibles-financial-data-api': '/logos/equibles.png',
+  'agent-parts-directory-api': '/logos/brand-agent-parts.svg',
   'mikrotik-mcp': '/logos/mikrotik-mcp.svg',
   'supaseo-mcp': '/logos/supaseo-mcp.svg',
   'csv-import-guard': '/logos/csv-import-guard.svg',
