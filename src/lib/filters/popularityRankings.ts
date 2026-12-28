@@ -190,6 +190,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'docflags-mcp-server',
     'mikrotik-mcp',
     'supaseo-mcp',
+    'aigov-core-local-mcp-bridge',
   ],
 
   'apis-integrations': [

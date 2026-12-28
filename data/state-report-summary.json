@@ -1,26 +1,26 @@
 {
-  "totalOffers": 8537,
+  "totalOffers": 8538,
   "verifiedCount": 8339,
-  "needsReviewCount": 198,
+  "needsReviewCount": 199,
   "cardRequiredCounts": {
     "not_required": 8482,
     "required": 27,
-    "unknown": 28
+    "unknown": 29
   },
   "phoneCounts": {
     "not_required": 0,
     "required": 2,
-    "unknown": 8535
+    "unknown": 8536
   },
   "kycCounts": {
     "not_required": 0,
     "required": 8,
-    "unknown": 8529
+    "unknown": 8530
   },
   "evidenceTypeCounts": {
     "pricing_doc": 191,
     "docs": 1039,
-    "github_repo": 7252,
+    "github_repo": 7253,
     "other": 55
   },
   "llmStats": {
@@ -69,9 +69,9 @@
     {
       "slug": "mcp",
       "name": "MCP",
-      "total": 5008,
+      "total": 5009,
       "verified": 5008,
-      "needsReview": 0,
+      "needsReview": 1,
       "noCard": 5004
     },
     {
