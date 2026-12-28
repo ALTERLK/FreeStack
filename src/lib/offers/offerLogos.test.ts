@@ -98,7 +98,7 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
     '/logos/brand-melegaspace.webp'
   );
 
-  assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2432);
+  assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2433);
   const pdfEvidence = bySlug.get('percentfolio-pdf-evidence-api')!;
   assert.equal(pdfEvidence.classification.subcategory, 'Documents & Productivity');
   assert.equal(pdfEvidence.verification.status, 'verified');
@@ -107,6 +107,10 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   assert.equal(screenmint.classification.subcategory, 'Development');
   assert.equal(screenmint.verification.status, 'verified');
   assert.equal(resolveOfferBrandLogoSrc(screenmint), '/logos/screenmint.svg');
+  const equibles = bySlug.get('equibles-financial-data-api')!;
+  assert.equal(equibles.classification.subcategory, 'Finance');
+  assert.equal(equibles.verification.status, 'needs_review');
+  assert.equal(resolveOfferBrandLogoSrc(equibles), '/logos/equibles.png');
 
   const publicDir = path.resolve(process.cwd(), 'public');
   const openaiSvg = fs.readFileSync(path.join(publicDir, 'logos/brand-openai.svg'), 'utf8');

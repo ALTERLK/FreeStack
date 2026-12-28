@@ -283,6 +283,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'percentfolio-pdf-evidence-api',
     'pangolinfo-amazon-scraper-api',
     'screenmint-screenshot-video-api',
+    'equibles-financial-data-api',
   ],
 
   'design-creative': [

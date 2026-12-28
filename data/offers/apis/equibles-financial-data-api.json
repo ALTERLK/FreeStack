@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "equibles-financial-data-api",
+    "name": "Equibles Financial Data API",
+    "slug": "equibles-financial-data-api",
+    "provider": "Equibles",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "apis-integrations",
+    "subcategory": "Finance",
+    "resource_type": "api",
+    "pricing_model": "free_tier",
+    "tags": [
+      "public-api",
+      "rest-api",
+      "no-card",
+      "finance",
+      "stocks",
+      "mcp",
+      "ai-agents"
+    ]
+  },
+  "description": "REST API for company data as JSON: financial statements, earnings call transcripts, daily stock and ETF prices, 13F holdings and insider trades. A hosted MCP server shares the same free daily allowance. Needs a free account and API key.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "API and MCP requests",
+        "value": "100 requests",
+        "period": "per day, shared across REST and MCP; resets at 00:00 UTC"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "not_required",
+      "payment_method_notes": "Free to start with no credit card.",
+      "phone_verification": "unknown",
+      "id_kyc": "unknown",
+      "waitlist": "unknown"
+    },
+    "commercial_use": "unknown",
+    "end_date": null,
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Daily stock prices reach the API and MCP server 4 hours after the close on the free plan.",
+      "Option chains are not in the free plan.",
+      "Bulk requests for a whole market need a paid plan.",
+      "Over the daily limit, the REST API returns a 429 until the counter resets."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Free account and API key; every request sends the key as a Bearer token."
+  },
+  "links": {
+    "official": "https://equibles.com/docs/api",
+    "signup": null,
+    "documentation": "https://equibles.com/docs/api",
+    "pricing": "https://equibles.com/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "equibles-pricing",
+        "url": "https://equibles.com/pricing",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-28"
+      },
+      {
+        "id": "equibles-api-docs",
+        "url": "https://equibles.com/docs/api",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-28"
+      },
+      {
+        "id": "equibles-mcp-docs",
+        "url": "https://equibles.com/docs/mcp",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "equibles-pricing",
+        "field_path": "access.free_limits[0].value",
+        "quote": "Free includes 100 requests per day, counted across MCP and REST together.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-pricing",
+        "field_path": "access.free_limits[0].period",
+        "quote": "The counter resets every day at 00:00 UTC.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-mcp-docs",
+        "field_path": "access.requirements.card_required",
+        "quote": "free to start with no credit card",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-mcp-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "you sign in with your Equibles account",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-api-docs",
+        "field_path": "eligibility.conditions",
+        "quote": "must include your API key as a Bearer token",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-pricing",
+        "field_path": "access.restrictions[0]",
+        "quote": "API and MCP prices arrive 4 hours after the close.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-pricing",
+        "field_path": "access.restrictions[1]",
+        "quote": "Option chains need Plus or Pro.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-pricing",
+        "field_path": "access.restrictions[2]",
+        "quote": "Bulk requests for a whole market require REST and a Pro or Enterprise plan.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-pricing",
+        "field_path": "access.restrictions[3]",
+        "quote": "the REST API returns a 429",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-api-docs",
+        "field_path": "description",
+        "quote": "The REST API serves Equibles data as plain JSON over HTTPS",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "equibles-api-docs",
+        "field_path": "description",
+        "quote": "The free allowance is shared with the MCP server.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Provider self-submission. Quotes read on the three official pages on 2026-12-28; left for a maintainer to promote."
+  },
+  "metadata": {
+    "created_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "evidence_type": "pricing_doc",
+    "featured": false,
+    "contributor": "daniel3303"
+  }
+}
