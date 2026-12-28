@@ -1119,6 +1119,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'mikrotik-mcp': '/logos/mikrotik-mcp.svg',
   'supaseo-mcp': '/logos/supaseo-mcp.svg',
   'csv-import-guard': '/logos/csv-import-guard.svg',
+  'zipline-github-actions-runners': '/logos/zipline.svg',
 };
 
 const PROVIDER_FALLBACKS: Array<[RegExp, string]> = [

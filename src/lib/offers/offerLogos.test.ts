@@ -119,18 +119,18 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 151 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 151 verified and 1 pending developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 151, `Expected 151 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 152, `Expected 152 Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
     assert.equal(
       offer.verification.status,
-      'verified',
-      `Developer tool ${offer.identity.slug} must be verified`
+      offer.identity.slug === 'zipline-github-actions-runners' ? 'needs_review' : 'verified',
+      `Unexpected status for ${offer.identity.slug}`
     );
     assert.equal(
       offer.classification.resource_type,
