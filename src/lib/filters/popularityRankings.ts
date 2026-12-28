@@ -282,6 +282,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'percentfolio-pdf-evidence-api',
     'pangolinfo-amazon-scraper-api',
     'screenmint-screenshot-video-api',
+    'agent-parts-directory-api',
   ],
 
   'design-creative': [
